@@ -125,6 +125,12 @@
       "round": 21,
       "slug": "las-vegas",
       "valid": false
+    },
+    {
+      "reason": "any API: 500 calls/h",
+      "round": 22,
+      "slug": "qatar",
+      "valid": false
     }
   ],
   "hero": "monaco",
@@ -233,6 +239,11 @@
       "name": "Las Vegas Grand Prix",
       "round": 21,
       "slug": "las-vegas"
+    },
+    {
+      "name": "Qatar Grand Prix",
+      "round": 22,
+      "slug": "qatar"
     }
   ]
 }
